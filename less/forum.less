@@ -1,0 +1,79 @@
+.ClientFenceServices {
+  margin-top: 20px;
+  padding: 14px 16px;
+  border-radius: var(--border-radius);
+  background: var(--control-bg);
+  color: var(--control-color);
+
+  &-header, li {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+  }
+
+  h2 {
+    margin: 0;
+    font-size: 14px;
+  }
+
+  ul {
+    list-style: none;
+    margin: 8px 0 0;
+    padding: 0;
+  }
+
+  li {
+    padding: 7px 0;
+    border-top: 1px solid var(--body-bg);
+    color: var(--text-color);
+
+    > :first-child {
+      min-width: 0;
+      overflow-wrap: anywhere;
+    }
+  }
+
+  p {
+    margin: 8px 0 0;
+  }
+
+  &-header a, &-status {
+    flex-shrink: 0;
+  }
+
+  &-status {
+    padding: 0 8px;
+    border-radius: var(--border-radius);
+    background: var(--control-success-bg);
+    color: var(--control-success-color);
+  }
+
+  &-note {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 5px;
+    font-size: 13px;
+  }
+}
+
+// One class only, so that fof/oauth's icons-only size (two classes) wins.
+.LogInButton--clientfence {
+  --button-color: var(--body-bg);
+  --button-bg: var(--text-color);
+  --button-bg-hover: color-mix(in srgb, var(--text-color) 85%, var(--body-bg));
+  --button-bg-active: var(--button-bg-hover);
+  --button-bg-disabled: var(--button-bg);
+  // The host's name can be long: it wraps when it does not fit the login window.
+  width: 100%;
+  white-space: normal;
+}
+
+// Flarum's list is 200px wide, too narrow for a usual host name: ours is as wide as the fields, the others stay where they were.
+.LogInButtons:has(.LogInButton--clientfence):not(.FoFLogInButtons--icons) {
+  width: auto;
+
+  > :not(.LogInButtonContainer--clientfence) {
+    margin-inline: calc(~"50% - 100px");
+  }
+}

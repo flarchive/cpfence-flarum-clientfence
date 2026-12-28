@@ -1,0 +1,10 @@
+{
+  "extends": "flarum-tsconfig",
+  // The typings come from the packages that `composer install` puts in this extension's vendor folder.
+  "include": ["src/**/*", "../vendor/flarum/core/js/dist-typings/@types/**/*"],
+  "compilerOptions": {
+    "paths": {
+      "flarum/*": ["../vendor/flarum/core/js/dist-typings/*"]
+    }
+  }
+}

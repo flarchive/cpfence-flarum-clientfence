@@ -1,0 +1,23 @@
+cpfence-clientfence:
+  admin:
+    connection: Connection code
+    connection_help: Make it in ClientFence under Pro Tools > Flarum forum > Settings. A code from a different ClientFence clears the links between accounts.
+    invalid_code: Enter a valid connection code from a ClientFence portal that uses HTTPS.
+    view_services: See the services of members
+  forum:
+    services: "Services at {name}"
+    active: Active
+    since: "Client since {date}."
+    read_now: Read just now, not kept on the forum.
+    open_client: Open the client
+    not_linked: No client account is linked.
+    no_answer: The client portal does not answer right now.
+    no_services: No active services.
+    hidden: Services are hidden in the client portal's settings.
+
+fof-oauth:
+  forum:
+    providers:
+      clientfence: ClientFence
+    log_in:
+      with_clientfence_button: '=> fof-oauth.forum.log_in.with_button'

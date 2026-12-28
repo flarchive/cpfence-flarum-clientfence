@@ -1,0 +1,8 @@
+/tests export-ignore
+/phpunit.xml export-ignore
+/js/src export-ignore
+/js/*.ts export-ignore
+/js/package*.json export-ignore
+/js/tsconfig.json export-ignore
+/js/webpack.config.js export-ignore
+/.git* export-ignore
