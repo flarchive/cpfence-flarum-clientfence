@@ -2,13 +2,13 @@
 
 > **Read-only archive of released versions of cpfence/flarum-clientfence.** Not for installation: use [Packagist](https://packagist.org/packages/cpfence/flarum-clientfence) or the [upstream repository](https://github.com/cPFence/flarum-clientfence).
 
-**0** versions archived · Latest: [`v1.0.0`](https://github.com/flarchive/cpfence-flarum-clientfence/tree/archive/v1.0.0) · License: `MIT` · Flarum: `^2.1`
+**1** versions archived · Latest: [`v1.0.0`](https://github.com/flarchive/cpfence-flarum-clientfence/tree/archive/v1.0.0) · License: `MIT` · Flarum: `^2.1`
 
 ## Archived Versions
 
 | Version | Released | Flarum | Source |
 |---|---|---|---|
-| — | — | — | — |
+| `v1.0.0` | 2026-12-28 | `^2.1` | [Browse](https://github.com/flarchive/cpfence-flarum-clientfence/tree/archive/v1.0.0) |
 
 Catalog entry: [packages/cpfence-flarum-clientfence.json](https://github.com/flarchive/archive-index/blob/main/packages/cpfence-flarum-clientfence.json)
 
